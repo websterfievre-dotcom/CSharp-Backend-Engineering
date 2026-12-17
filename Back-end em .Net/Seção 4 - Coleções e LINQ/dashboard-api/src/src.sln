@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.002.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Dashboard.API.Test.Test", "Dashboard.API.Test.Test\Dashboard.API.Test.Test.csproj", "{118FC120-3622-44B3-B8FE-B73683E0C833}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Dashboard.API", "Dashboard.API\Dashboard.API.csproj", "{A6DF09BC-DD2A-4954-A1C3-53610A28D40D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{118FC120-3622-44B3-B8FE-B73683E0C833}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{118FC120-3622-44B3-B8FE-B73683E0C833}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{118FC120-3622-44B3-B8FE-B73683E0C833}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{118FC120-3622-44B3-B8FE-B73683E0C833}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A6DF09BC-DD2A-4954-A1C3-53610A28D40D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6DF09BC-DD2A-4954-A1C3-53610A28D40D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6DF09BC-DD2A-4954-A1C3-53610A28D40D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6DF09BC-DD2A-4954-A1C3-53610A28D40D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {ABD6FD95-57E9-4903-8D8F-0F4A6B67CB9D}
+	EndGlobalSection
+EndGlobal

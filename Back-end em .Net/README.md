@@ -15,3 +15,4 @@ Exercises for the Trybe back-end course.
 
 - [**Trybe Games**](Se%C3%A7%C3%A3o%204%20-%20Cole%C3%A7%C3%B5es%20e%20LINQ/trybe-games/): Starter exercise for managing a game catalog.
 - [**Medical Center**](Se%C3%A7%C3%A3o%204%20-%20Cole%C3%A7%C3%B5es%20e%20LINQ/medical-center/): Starter exercise for generating reports from sample medical-center data.
+- [**Dashboard API**](Se%C3%A7%C3%A3o%204%20-%20Cole%C3%A7%C3%B5es%20e%20LINQ/dashboard-api/): Starter project for supplying data to a dashboard.

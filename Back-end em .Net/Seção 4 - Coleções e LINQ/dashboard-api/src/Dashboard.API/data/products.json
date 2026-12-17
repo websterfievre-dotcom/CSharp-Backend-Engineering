@@ -1,0 +1,302 @@
+[
+    {
+      "Id": 1,
+      "Name": "Smartphone",
+      "Price": 2000,
+      "CategoryId": 1
+    },
+    {
+      "Id": 2,
+      "Name": "Laptop",
+      "Price": 4000,
+      "CategoryId": 3
+    },
+    {
+      "Id": 3,
+      "Name": "Tablet",
+      "Price": 1000,
+      "CategoryId": 4
+    },
+    {
+      "Id": 4,
+      "Name": "Smartwatch",
+      "Price": 800,
+      "CategoryId": 1
+    },
+    {
+      "Id": 5,
+      "Name": "Fones de ouvido sem fio",
+      "Price": 500,
+      "CategoryId": 1
+    },
+    {
+      "Id": 6,
+      "Name": "Câmera digital",
+      "Price": 1500,
+      "CategoryId": 4
+    },
+    {
+      "Id": 7,
+      "Name": "PC Gaming",
+      "Price": 7000,
+      "CategoryId": 3
+    },
+    {
+      "Id": 8,
+      "Name": "Drone",
+      "Price": 2500,
+      "CategoryId": 4
+    },
+    {
+      "Id": 9,
+      "Name": "Console de videogame",
+      "Price": 2200,
+      "CategoryId": 4
+    },
+    {
+      "Id": 10,
+      "Name": "Roteador Wi-Fi",
+      "Price": 150,
+      "CategoryId": 3
+    },
+    {
+      "Id": 11,
+      "Name": "Smart TV",
+      "Price": 3500,
+      "CategoryId": 4
+    },
+    {
+      "Id": 12,
+      "Name": "Caixa de som Bluetooth",
+      "Price": 300,
+      "CategoryId": 3
+    },
+    {
+      "Id": 13,
+      "Name": "Carregador sem fio",
+      "Price": 80,
+      "CategoryId": 1
+    },
+    {
+      "Id": 14,
+      "Name": "Power bank",
+      "Price": 100,
+      "CategoryId": 1
+    },
+    {
+      "Id": 15,
+      "Name": "Teclado mecânico",
+      "Price": 400,
+      "CategoryId": 3
+    },
+    {
+      "Id": 16,
+      "Name": "Mouse gaming",
+      "Price": 250,
+      "CategoryId": 3
+    },
+    {
+      "Id": 17,
+      "Name": "Monitor ultrawide",
+      "Price": 2000,
+      "CategoryId": 3
+    },
+    {
+      "Id": 18,
+      "Name": "Placa de vídeo",
+      "Price": 1500,
+      "CategoryId": 2
+    },
+    {
+      "Id": 19,
+      "Name": "Processador",
+      "Price": 1000,
+      "CategoryId": 2
+    },
+    {
+      "Id": 20,
+      "Name": "Memória RAM",
+      "Price": 400,
+      "CategoryId": 2
+    },
+    {
+      "Id": 21,
+      "Name": "Disco rígido externo",
+      "Price": 300,
+      "CategoryId": 2
+    },
+    {
+      "Id": 22,
+      "Name": "SSD",
+      "Price": 500,
+      "CategoryId": 2
+    },
+    {
+      "Id": 23,
+      "Name": "Roteador mesh",
+      "Price": 300,
+      "CategoryId": 3
+    },
+    {
+      "Id": 24,
+      "Name": "Fechadura inteligente",
+      "Price": 600,
+      "CategoryId": 5
+    },
+    {
+      "Id": 25,
+      "Name": "Caixa de som inteligente",
+      "Price": 500,
+      "CategoryId": 4
+    },
+    {
+      "Id": 26,
+      "Name": "Câmera de segurança inteligente",
+      "Price": 400,
+      "CategoryId": 5
+    },
+    {
+      "Id": 27,
+      "Name": "Kit de automação residencial",
+      "Price": 800,
+      "CategoryId": 5
+    },
+    {
+      "Id": 28,
+      "Name": "Relógio inteligente para fitness",
+      "Price": 700,
+      "CategoryId": 1
+    },
+    {
+      "Id": 29,
+      "Name": "Carregador rápido",
+      "Price": 50,
+      "CategoryId": 1
+    },
+    {
+      "Id": 30,
+      "Name": "Mochila com carregador USB",
+      "Price": 150,
+      "CategoryId": 1
+    },
+    {
+      "Id": 31,
+      "Name": "Hub USB-C",
+      "Price": 80,
+      "CategoryId": 3
+    },
+    {
+      "Id": 32,
+      "Name": "Adaptador HDMI sem fio",
+      "Price": 200,
+      "CategoryId": 3
+    },
+    {
+      "Id": 33,
+      "Name": "Leitor de código de barras",
+      "Price": 100,
+      "CategoryId": 4
+    },
+    {
+      "Id": 34,
+      "Name": "Relógio de mesa digital",
+      "Price": 100,
+      "CategoryId": 4
+    },
+    {
+      "Id": 35,
+      "Name": "Webcam de alta definição",
+      "Price": 150,
+      "CategoryId": 3
+    },
+    {
+      "Id": 36,
+      "Name": "Bateria recarregável AA/AAA",
+      "Price": 50,
+      "CategoryId": 4
+    },
+    {
+      "Id": 37,
+      "Name": "Projetor portátil",
+      "Price": 800,
+      "CategoryId": 4
+    },
+    {
+      "Id": 38,
+      "Name": "Cartão de memória SD de alta capacidade",
+      "Price": 100,
+      "CategoryId": 1
+    },
+    {
+      "Id": 39,
+      "Name": "Bastão de selfie com controle remoto",
+      "Price": 50,
+      "CategoryId": 4
+    },
+    {
+      "Id": 40,
+      "Name": "Adaptador de tomada internacional",
+      "Price": 50,
+      "CategoryId": 5
+    },
+    {
+      "Id": 41,
+      "Name": "Carregador de carro USB",
+      "Price": 30,
+      "CategoryId": 1
+    },
+    {
+      "Id": 42,
+      "Name": "Kit de realidade aumentada para educação",
+      "Price": 300,
+      "CategoryId": 4
+    },
+    {
+      "Id": 43,
+      "Name": "Disco externo SSD",
+      "Price": 400,
+      "CategoryId": 2
+    },
+    {
+      "Id": 44,
+      "Name": "Estojo para fones de ouvido",
+      "Price": 50,
+      "CategoryId": 1
+    },
+    {
+      "Id": 45,
+      "Name": "Capa à prova d'água para smartphone",
+      "Price": 50,
+      "CategoryId": 1
+    },
+    {
+      "Id": 46,
+      "Name": "Câmera de ação 360 graus",
+      "Price": 400,
+      "CategoryId": 4
+    },
+    {
+      "Id": 47,
+      "Name": "Adaptador Bluetooth para carro",
+      "Price": 50,
+      "CategoryId": 1
+    },
+    {
+      "Id": 48,
+      "Name": "Fones de ouvido com cancelamento de ruído",
+      "Price": 600,
+      "CategoryId": 1
+    },
+    {
+      "Id": 49,
+      "Name": "Câmera de monitoramento para bebês",
+      "Price": 250,
+      "CategoryId": 5
+    },
+    {
+      "Id": 50,
+      "Name": "Suporte para notebook",
+      "Price": 50,
+      "CategoryId": 3
+    }
+]

@@ -1,0 +1,205 @@
+<html>
+
+<head>
+    <meta charset="utf-8" />
+
+    <title>Dashboard</title>
+    <style>
+        body {
+            background-color: #222831;
+            padding: 0;
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #ffffff;
+        }
+
+        .div-cards {
+            display: flex;
+            flex-direction: row;
+        }
+
+        .div-card-info {
+            background-color: #31363F;
+            flex: 1;
+            margin: 30px 35px;
+        }
+
+        .div-card-info h3 {
+            font-weight: lighter;
+            margin: 22px;
+            font-size: 2.9em;
+        }
+
+        .div-card-info h4 {
+            font-weight: lighter;
+            text-align: right;
+            margin: 22px;
+            font-size: 0.9em;
+        }
+
+        .div-card-graph {
+            background-color: #31363F;
+            flex: 1;
+            margin: 30px 35px;
+            height:250px;
+            padding-bottom: 110px;
+        }
+         .div-card-graph h3{
+            font-size: 1.4em;
+            text-align:center;
+            margin-bottom: 25px;
+        }
+
+        .div-header {
+            width: 100%;
+            height: 80px;
+            background: #376699;
+        }
+        .div-header h1 {
+            text-align: center;
+            margin:10px;
+            padding-top:20px;
+        }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+   
+</head>
+
+<body>
+    <div class="div-header">
+        <h1>Sales Dashboard</h1>
+    </div>
+    <div class="div-cards">
+        <div class="div-card-info">
+            <h3>@ViewBag.invoiceQuant</h3>
+            <h4>Invoices Quantity</h4>
+        </div>
+
+        <div class="div-card-info">
+            <h3>@ViewBag.customerQuant</h3>
+            <h4>Customers Quantity</h4>
+        </div>
+
+        <div class="div-card-info">
+            <h3>@ViewBag.productQuant</h3>
+            <h4>Products Quantity</h4>
+        </div>
+
+    </div>
+
+    <div class="div-cards">
+        <div class="div-card-graph">
+            <h3>Sales by Payment Method</h3>
+            <canvas id="chartA"></canvas>
+        </div>
+        <div class="div-card-graph">
+            <h3>Sales by Category</h3>
+            <canvas id="chartB"></canvas>
+        </div>
+    </div>
+
+    <div class="div-cards">
+        <div class="div-card-graph">
+            <h3>Sales by Month</h3>
+            <canvas id="chartMonth"></canvas>
+        </div>
+    </div>
+    
+
+     <script>
+        const ctxA = document.getElementById('chartA');
+        const ctxB = document.getElementById('chartB');
+       
+        const chartA = new Chart(ctxA, {
+            type: 'pie',
+            data: {
+                labels: [
+                    @(Html.Raw(ViewBag.salesPaymentLabel))
+                ],
+                datasets: [{
+                    label: 'Value',
+                    data: [
+                    @foreach(var item in ViewBag.salesPayment)
+                    {
+                        @($"{item.value},")
+                    }
+                    ],
+                    borderWidth: 1,
+                    backgroundColor: ["#76ABAE", "#649BB1", "#6689AF", "#7774A2", "#895D87", "#8F4861", "#94B0B2", "#A09FC0", "#6C6C8A"]
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+            }
+        });
+
+
+        const chartB =  new Chart(ctxB, {
+            type: 'pie',
+            data: {
+                labels: [
+                    @(Html.Raw(ViewBag.salesCategoryLabel))
+                ],
+                datasets: [{
+                    label: 'Value',
+                    data: [
+                    @foreach(var item in ViewBag.salesCategory)
+                    {
+                        @($"{item.value},")
+                    }
+                    ],
+                    borderWidth: 1,
+                    backgroundColor: ["#76ABAE", "#649BB1", "#6689AF", "#7774A2", "#895D87", "#8F4861", "#94B0B2", "#A09FC0", "#6C6C8A"]
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+            }
+        });
+
+        chartA.options.plugins.legend.position = 'right';
+        chartA.options.plugins.legend.labels.color = 'rgb(255,255,255)';
+        chartA.update();
+
+        chartB.options.plugins.legend.position = 'right';
+        chartB.options.plugins.legend.labels.color = 'rgb(255,255,255)';
+        chartB.update();
+
+        const ctxMonth = document.getElementById('chartMonth');
+       
+        const chartMonth = new Chart(ctxMonth, {
+            type: 'line',
+            data: {
+                labels: [
+                    @(Html.Raw(ViewBag.salesMonthLabel))
+                ],
+                datasets: [{
+                    label: 'Sale',
+                    data: [
+                    @foreach(var item in ViewBag.salesMonth)
+                    {
+                        @($"{item.value},")
+                    }
+                    ],
+                    borderWidth: 1,
+                    tension: 0.1
+                    //backgroundColor: ["#76ABAE", "#649BB1", "#6689AF", "#7774A2", "#895D87", "#8F4861", "#94B0B2", "#A09FC0", "#6C6C8A"]
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+            }
+        });
+
+        chartMonth.options.plugins.legend.labels.color = 'rgb(255,255,255)';
+        chartMonth.update();
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,22 @@
+[
+    {
+        "Id": "1",
+        "Name": "Smartphone e Acessórios"
+    },
+    {
+        "Id": "2",
+        "Name": "Hardware"
+    },
+    {
+        "Id": "3",
+        "Name": "Computadores e Periféricos"
+    },
+    {
+        "Id": "4",
+        "Name": "Eletrônicos e eletroportáteis"
+    },
+    {
+        "Id": "5",
+        "Name": "Automação residencial"
+    }
+]
