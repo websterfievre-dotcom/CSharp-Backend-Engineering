@@ -20,3 +20,7 @@ Exercises for the Trybe back-end course.
 ## Seção 5 - Persistência de Dados
 
 - [**Code First**](Se%C3%A7%C3%A3o%205%20-%20Persist%C3%AAncia%20de%20Dados/code-first/): Starter exercise for mapping entities and building a database context using the Code First approach.
+
+## Seção 6 - Primeira Aplicação em Camadas
+
+- [**EShop**](Se%C3%A7%C3%A3o%206%20-%20Primeira%20Aplica%C3%A7%C3%A3o%20em%20Camadas/eshop/): Starter exercise for configuring database relationships with Entity Framework Core’s Fluent API.
