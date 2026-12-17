@@ -9,3 +9,4 @@ Exercises for the Trybe back-end course.
 ## Seção 3 - Roteamento e Injeção de Dependências
 
 - [**To Do API**](Se%C3%A7%C3%A3o%203%20-%20Roteamento%20e%20Inje%C3%A7%C3%A3o%20de%20Depend%C3%AAncias/todo-api/): Practice maintaining an existing API.
+- [**Recipes API**](Se%C3%A7%C3%A3o%203%20-%20Roteamento%20e%20Inje%C3%A7%C3%A3o%20de%20Depend%C3%AAncias/recipes-api/): Starter project for an API that manages recipes.
