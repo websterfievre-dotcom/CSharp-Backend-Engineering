@@ -1,0 +1,32 @@
+[
+    {
+        "Id": 1,
+        "Name": "Juliana",
+        "Specialty": "Pediatrics"
+    },
+    {
+        "Id": 2,
+        "Name": "Emily",
+        "Specialty": "Obstetrics and Gynecology"
+    },
+    {
+        "Id": 3,
+        "Name": "Sophia",
+        "Specialty": "Dermatology"
+    },
+    {
+        "Id": 4,
+        "Name": "Isabella",
+        "Specialty": "Psychiatry"
+    },
+    {
+        "Id": 5,
+        "Name": "Olivia",
+        "Specialty": "Ophthalmology"
+    },
+    {
+        "Id": 6,
+        "Name": "Emma",
+        "Specialty": "Internal Medicine"
+    }
+]

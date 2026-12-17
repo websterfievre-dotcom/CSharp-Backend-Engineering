@@ -1,0 +1,102 @@
+[
+    {
+        "Id": 1,
+        "Name": "Carla Gomez",
+        "BloodType": "A+"
+    },
+    {
+        "Id": 2,
+        "Name": "Maria Rodriguez",
+        "BloodType": "B+"
+    },
+    {
+        "Id": 3,
+        "Name": "Ana Hernandez",
+        "BloodType": "O+"
+    },
+    {
+        "Id": 4,
+        "Name": "Luisa Perez",
+        "BloodType": "AB+"
+    },
+    {
+        "Id": 5,
+        "Name": "Mariana Martinez",
+        "BloodType": "A-"
+    },
+    {
+        "Id": 6,
+        "Name": "Beatriz Lopez",
+        "BloodType": "B-"
+    },
+    {
+        "Id": 7,
+        "Name": "Fernanda Sanchez",
+        "BloodType": "O-"
+    },
+    {
+        "Id": 8,
+        "Name": "Isabel Gonzalez",
+        "BloodType": "AB-"
+    },
+    {
+        "Id": 9,
+        "Name": "Camila Torres",
+        "BloodType": "A+"
+    },
+    {
+        "Id": 10,
+        "Name": "Juliana Diaz",
+        "BloodType": "B+"
+    },
+    {
+        "Id": 11,
+        "Name": "Luciana Ramirez",
+        "BloodType": "O+"
+    },
+    {
+        "Id": 12,
+        "Name": "Carolina Flores",
+        "BloodType": "AB+"
+    },
+    {
+        "Id": 13,
+        "Name": "Fátima Castro",
+        "BloodType": "A-"
+    },
+    {
+        "Id": 14,
+        "Name": "Patrícia Jimenez",
+        "BloodType": "B-"
+    },
+    {
+        "Id": 15,
+        "Name": "Rita Navarro",
+        "BloodType": "O-"
+    },
+    {
+        "Id": 16,
+        "Name": "Vitória Molina",
+        "BloodType": "AB-"
+    },
+    {
+        "Id": 17,
+        "Name": "Laura Alvarez",
+        "BloodType": "A+"
+    },
+    {
+        "Id": 18,
+        "Name": "Tatiana Ramos",
+        "BloodType": "B+"
+    },
+    {
+        "Id": 19,
+        "Name": "Marina Ortiz",
+        "BloodType": "O+"
+    },
+    {
+        "Id": 20,
+        "Name": "Roberta Serrano",
+        "BloodType": "AB+"
+    }
+]
