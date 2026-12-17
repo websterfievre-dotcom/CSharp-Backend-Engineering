@@ -1,0 +1,16 @@
+[
+  {
+    "Id": 1,
+    "Email": "student@example.com",
+    "Password": "Abc12345",
+    "ConfirmPassword": "Abc12345",
+    "FirstName": "Sample",
+    "LastName": "Student",
+    "BirthDate": "2000-01-01T00:00:00",
+    "MaritalStatus": "married",
+    "Phone": "+5500000000001",
+    "AlternatePhone": "+5500000000002",
+    "Passport": "123456789",
+    "Document": "123456789"
+  }
+]
