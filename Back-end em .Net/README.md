@@ -29,3 +29,4 @@ Exercises for the Trybe back-end course.
 ## Seção 7 - Tornando a Aplicação Segura
 
 - [**School Login**](Se%C3%A7%C3%A3o%207%20-%20Tornando%20a%20Aplica%C3%A7%C3%A3o%20Segura/school-login/): Starter exercise for building a school login with token-based authentication.
+- [**Trybe Hotel - B**](Se%C3%A7%C3%A3o%207%20-%20Tornando%20a%20Aplica%C3%A7%C3%A3o%20Segura/trybe-hotel-b/): Starter project for adding login and protected booking endpoints to the hotel API.
