@@ -24,3 +24,4 @@ Exercises for the Trybe back-end course.
 ## Seção 6 - Primeira Aplicação em Camadas
 
 - [**EShop**](Se%C3%A7%C3%A3o%206%20-%20Primeira%20Aplica%C3%A7%C3%A3o%20em%20Camadas/eshop/): Starter exercise for configuring database relationships with Entity Framework Core’s Fluent API.
+- [**Trybe Hotel**](Se%C3%A7%C3%A3o%206%20-%20Primeira%20Aplica%C3%A7%C3%A3o%20em%20Camadas/trybe-hotel/): Starter project for a layered hotel API with data persistence.
