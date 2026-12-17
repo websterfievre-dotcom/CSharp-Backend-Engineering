@@ -34,3 +34,7 @@ Exercises for the Trybe back-end course.
 ## Seção 8 - Filters
 
 - [**User API**](Se%C3%A7%C3%A3o%208%20-%20Filters/user-api/): Starter exercise for validating and processing a user request with ASP.NET filters.
+
+## Seção 9 - Serviços Externos
+
+- [**Cargo Route**](Se%C3%A7%C3%A3o%209%20-%20Servi%C3%A7os%20Externos/cargo-route/): Starter exercise for calculating the distance of a logistics route.
